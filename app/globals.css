@@ -1,0 +1,160 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  background: linear-gradient(180deg, #eef2ff, #f8fafc);
+  color: #0f172a;
+  line-height: 1.8;
+  font-size: 18px;
+}
+
+/* ===== LAYOUT ===== */
+.wrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 60px 24px;
+}
+
+.card {
+  background: white;
+  border-radius: 20px;
+  padding: 36px;
+  margin-bottom: 32px;
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
+}
+
+/* ===== HERO ===== */
+.hero {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.hero h1 {
+  font-size: 52px;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  font-size: 22px;
+  color: #475569;
+}
+
+/* ===== TITLES ===== */
+h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+h3 {
+  font-size: 22px;
+  margin-top: 20px;
+}
+
+/* ===== TEXT ===== */
+p {
+  margin-bottom: 14px;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+/* ===== BADGES ===== */
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.badge {
+  padding: 10px 16px;
+  background: #eef2ff;
+  color: #3730a3;
+  border-radius: 999px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* ===== LINKS ===== */
+a {
+  color: #4f46e5;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ===== DARK MODE ===== */
+body.dark {
+  background: linear-gradient(180deg, #020617, #020617);
+  color: #e5e7eb;
+}
+
+body.dark .card {
+  background: #020617;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+}
+
+body.dark h1,
+body.dark h2,
+body.dark h3 {
+  color: #f8fafc;
+}
+
+body.dark p,
+body.dark li {
+  color: #cbd5f5;
+}
+
+body.dark .badge {
+  background: #1e293b;
+  color: #e0e7ff;
+}
+
+body.dark a {
+  color: #a5b4fc;
+}
+
+/* ===== TOGGLE BUTTON ===== */
+.toggle {
+  position: fixed;
+  top: 24px;
+  right: 24px;
+  background: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+body.dark .toggle {
+  background: #020617;
+  color: #f8fafc;
+}
+
+/* ===== AVATAR ===== */
+.avatar {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  border: 4px solid #e0e7ff;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+body.dark .avatar {
+  border-color: #1e293b;
+}
